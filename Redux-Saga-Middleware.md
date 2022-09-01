@@ -1,7 +1,7 @@
 # About redux-saga:
 - Saga is like a separate thread in your application that's solely responsible for side effects (i.e. asynchronous things like data fetching and impure things like accessing the browser cache or device storage). 
 
-- It uses generator function to handle side effect instead of async/await
+- It uses generator function to handle side effects instead of async/await
 
 ```js
 function* example() {
@@ -20,8 +20,10 @@ function* example() {
 
 # how can we improve our codebase with redux-saga:
 
-- How we manage the Dashboard's data
-<img width="882" alt="Screen Shot 2022-08-31 at 2 50 36 pm" src="https://user-images.githubusercontent.com/111416992/187595278-6b30f0f8-2f4f-47bb-8b52-78f55b5bc82f.png">
+- How we manage the dashboard data in inspection app
+<img width="1221" alt="Screen Shot 2022-09-01 at 8 28 54 pm" src="https://user-images.githubusercontent.com/111416992/187893302-e6fae8cf-675d-491e-b092-7022feece3ad.png">
+<img width="1221" alt="Screen Shot 2022-09-01 at 8 28 00 pm" src="https://user-images.githubusercontent.com/111416992/187893330-7b4f678b-8dd9-473e-8bca-a28c7ef1f76e.png">
+<img width="1221" alt="Screen Shot 2022-09-01 at 8 28 15 pm" src="https://user-images.githubusercontent.com/111416992/187893365-4eb0b024-efd3-401b-ac10-527a4b3b4105.png">
 
 - We can use red-saga to re-write the code
 ```js
@@ -67,7 +69,6 @@ const DashboardScreen = () => {
         dashboardActions.fetchData();
     }, []);
  
-    // easier to handler loading without using state (less variables === less headache!)
     if(!data) {
          return <Loading />
     }
@@ -76,14 +77,25 @@ const DashboardScreen = () => {
 }
 ```
 
-**We can make our components cleaner and more readable by moving the fetching, business logics into saga tasks. **<br/>
-**We also improve the app performance by reducing the number of re-render times. **
+- avoid the use of `async componentDidMount()` <br/>
+Component can be unmounted before the async task get completed and we will get this
+`Warning: Can't call setState (or forceUpdate) on
+an unmounted component. This is a no-op, but it
+indicates a memory leak in your application.
+To fix, cancel all subscriptions and asynchronous
+tasks in the componentWillUnmount method.`
+
+_=> It could make our components more readable by taking the fetching data, business logics and only return the necessary data to render._
+<br/>
+_=> We also improve the app performance by reducing the number of re-render times._
+
+
 
 ## Some useful effects that async/await can't do:
 - The `takeLatest()` effect is an example of something that you can't do with async/await:<br/>
 you can't abort an async function once it has started unless the async function errors or returns but redux-saga can!<br/>
 Example: <br/>
-Search input
-
-
-
+Search input - live demo.
+- The `take()` effect: can stop the current saga task and wait for the next action to continue.
+Example: <br/>
+Handle future actions - live demo
