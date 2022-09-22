@@ -16,7 +16,12 @@ function* example() {
 
 <img width="640" alt="Screen Shot 2022-08-29 at 10 51 35 pm" src="https://user-images.githubusercontent.com/111416992/187205330-c5d66e4c-8bd0-48f0-9ccd-fe20899f1509.png">
 
-- It looks similar to async/await but there are somethings it can do but async/await can't
+- It looks similar to async/await but there are somethings it can do but async/await can't.
+
+# benefits
+- split logics and UI
+- give ability to cancel promise (async/await can't do)
+- many other built-in effects.
 
 # how can we improve our codebase with redux-saga:
 
@@ -88,8 +93,6 @@ tasks in the componentWillUnmount method.`
 _=> It could make our components more readable by taking the fetching data, business logics and only return the necessary data to render._
 <br/>
 _=> We also improve the app performance by reducing the number of re-render times._
-
-
 
 ## Some useful effects that async/await can't do:
 - The `takeLatest()` effect is an example of something that you can't do with async/await:<br/>
