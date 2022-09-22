@@ -1,4 +1,4 @@
-# Connect GitHub to Jira
+# Benefits
 
 ## Automatic context in your Jira issues
 
@@ -8,9 +8,9 @@ Pull Requests
 Commits
 Branches
 
-Take actions on Jira issues
+## Take actions on Jira issues
 
-Use specific commands in your commit message to perform actions within Jira like:
+## Use specific commands in your commit message to perform actions within Jira like:
 
 Close an issue
 Add a comment
