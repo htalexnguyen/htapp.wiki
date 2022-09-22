@@ -1,4 +1,4 @@
-# About redux-saga:
+# redux-saga:
 - Saga is like a separate thread in your application that's solely responsible for side effects (i.e. asynchronous things like data fetching and impure things like accessing the browser cache or device storage). 
 
 - It uses generator function to handle side effects instead of async/await
