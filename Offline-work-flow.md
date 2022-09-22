@@ -13,3 +13,6 @@
 ### [WatermelonDB](https://github.com/Nozbe/WatermelonDB)
 - relational DB, same as backend.
 - support asynchronous & multi-threading
+
+### API
+- only 2 endpoint needed for mobile.
