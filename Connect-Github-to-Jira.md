@@ -17,6 +17,12 @@ Add a comment
 Update time tracking information
 Transition workflow state
 
+# Configuration
+
+https://github.com/settings/installations/28362148
+https://support.atlassian.com/jira-software-cloud/docs/process-issues-with-smart-commits/
+https://alex201090.atlassian.net/plugins/servlet/ac/com.github.integration.production/gh-addon-admin?s=com.github.integration.production__gh-addon-admin
+
 Show Jira information in GitHub
 
 Get references to Jira in GitHub issues and pull requests
