@@ -7,3 +7,9 @@
 ### API
 - using multiple endpoints to sync changes.
 - client needs multiple libraries to handle offline works.
+
+## New approach
+
+### [WatermelonDB](https://github.com/Nozbe/WatermelonDB)
+- relational DB, same as backend.
+- support asynchronous & multi-threading
