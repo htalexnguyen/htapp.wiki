@@ -1,6 +1,6 @@
-#Connect GitHub to Jira
+# Connect GitHub to Jira
 
-##Automatic context in your Jira issues
+## Automatic context in your Jira issues
 
 Get updates and links about what’s happening with your repositories in Jira issues for things like:
 
