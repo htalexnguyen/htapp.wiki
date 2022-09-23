@@ -19,6 +19,7 @@
 ### API
 - only 2 endpoint needed for mobile.
 
-<img width="978" alt="Screen Shot 2022-09-23 at 1 50 03 pm" src="https://user-images.githubusercontent.com/111416992/191889043-1e8a6dc9-6f94-4d8f-9b08-ae21bb51713e.png">
+<img width="790" alt="Screen Shot 2022-09-23 at 3 21 26 pm" src="https://user-images.githubusercontent.com/111416992/191896541-1748c161-7210-439b-bc18-8bc459647496.png">
+
 
 
