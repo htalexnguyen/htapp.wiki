@@ -8,6 +8,8 @@
 - using multiple endpoints to sync changes.
 - client needs multiple libraries to handle offline works.
 
+<img width="712" alt="Screen Shot 2022-09-23 at 1 41 16 pm" src="https://user-images.githubusercontent.com/111416992/191888140-cf72a10b-3c96-4fad-9b38-e0ef4a204cf1.png">
+
 ## New approach
 
 ### [WatermelonDB](https://github.com/Nozbe/WatermelonDB)
