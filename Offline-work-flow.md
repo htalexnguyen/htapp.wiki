@@ -1,8 +1,7 @@
 ## Current approach:
 
 ### [RealmJs](https://github.com/realm/realm-js)
-- non relational DB
-- store JSON string as field data
+- non relational DB, so some related data is stored as JSON string. Example: `Inspection` record has `employerEntried` field which is an array, and it is `stringified` and stored as string.
 - doesn't support asynchronous & multi-threading.
 - very slow when using debugger
 ### API
@@ -19,6 +18,7 @@
 
 ### API
 - only 2 endpoint needed for mobile.
+- no need redux persists, redux offline
 
 <img width="790" alt="Screen Shot 2022-09-23 at 3 21 26 pm" src="https://user-images.githubusercontent.com/111416992/191896541-1748c161-7210-439b-bc18-8bc459647496.png">
 
