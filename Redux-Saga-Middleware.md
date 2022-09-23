@@ -35,11 +35,5 @@ _=> It could make our components more readable by taking the fetching data, busi
 <br/>
 _=> We also improve the app performance by reducing the number of re-render times._
 
-## Some useful effects that async/await can't do:
-- The `takeLatest()` effect is an example of something that you can't do with async/await:<br/>
-you can't abort an async function once it has started unless the async function errors or returns but redux-saga can!<br/>
-Example: <br/>
-Search input - live demo.
-- The `take()` effect: can stop the current saga task and wait for the next action to continue.
-Example: <br/>
-Handle future actions - live demo
+## built-in effects:
+https://redux-saga.js.org/docs/api/#effect-creators
