@@ -19,7 +19,8 @@ function* example() {
 - It looks similar to async/await but there are somethings it can do but async/await can't.
 
 # benefits
-- split logics and UI
+- split logics and UI.
+- reduce number of re-render times
 - give ability to cancel promise (async/await can't do)
 - many other built-in effects.
 
