@@ -2,11 +2,11 @@
 
 # Benefits
 
-- Get updates and links about what’s happening with your repositories in Jira issues for things like:
+Get updates and links about what’s happening with your repositories in Jira issues for things like:
 
-Pull Requests<br/>
-Commits<br/>
-Branches<br/>
+- Pull Requests
+- Commits
+- Branches
 
 # Configuration
 
