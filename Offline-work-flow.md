@@ -21,6 +21,7 @@
 - no need redux-offline
 ...
 - build with [JSI](https://lightrun.com/answers/nozbe-watermelondb---performance-flickering-bisynchronicity---updaterfc) (RN new architecture is using JSI). [Read more about JSC vs JSI ](https://github.com/react-native-community/discussions-and-proposals/issues/91)
+- batch processing
 
 <img width="665" alt="Screen Shot 2022-09-23 at 4 05 21 pm" src="https://user-images.githubusercontent.com/111416992/191900670-e7e445db-396e-47f0-b927-cf56a3b2ca3e.png">
 
